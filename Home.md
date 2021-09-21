@@ -39,4 +39,3 @@ This is a demo of finding shortest paths using a visibility graph. Clicking on a
 
 # Euclidean Shortest Paths
 [Euclidean Shortest Paths](https://fribbels.github.io/shortestpath/writeup.html)
-https://fribbels.github.io/shortestpath/writeup.html
