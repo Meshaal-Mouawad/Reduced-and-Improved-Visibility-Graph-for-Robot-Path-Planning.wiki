@@ -33,6 +33,6 @@ Environment 2
 Environment 3
 
 
-Demos
-[Visibility Graph demo](https://fribbels.github.io/shortestpath/visgraph.html)
+# Demos
+[Visibility Graph demo](https://fribbels.github.io/shortestpath/visgraph.html), 
 This is a demo of finding shortest paths using a visibility graph. Clicking on any point on the map will show the shortest path from the source in blue, and all the visible points from that point in red.
