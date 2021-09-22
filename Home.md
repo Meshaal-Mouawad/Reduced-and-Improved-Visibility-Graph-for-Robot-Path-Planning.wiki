@@ -6,19 +6,14 @@ Bagley College of Engineering
 Mississippi State University
 Fall 2021
 
-Instructor: Dr. Chaomin Luo
-Milestone Project 2
 Reduced and Improved Visibility Graph for Robot Path Planning
-Note: Some requirements are subject to change.
+Note: this project is in the process and have not been completed yet.
 ((*Objectives*))
 The objective of the project is to
-* get familiar with Visibility Graph (VG) technique-based robot global path planning.
-* apply the Visibility Graph technique of robot global path planning learned in the classroom
-in workspace with a variety of obstacles.
+* use Visibility Graph (VG) technique-based robot global path planning.
+* apply the Visibility Graph technique of robot global path planning  in workspace with a variety of obstacles.
 * improve this Visibility Graph technique of robot path planning and attempt creation of
 Reduced Visibility Graph (RVG) algorithm.
-* revise the Visibility Graph learned in the classroom to Tangent Graph-based (TG) path
-planning (optional).
 
 ** Project Requirements **
 In the project, students are required to understand the Visibility Graph (VG) technique-based robot
