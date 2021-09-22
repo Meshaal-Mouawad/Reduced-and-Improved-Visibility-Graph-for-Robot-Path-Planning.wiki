@@ -2,6 +2,4 @@ Meshaal Mouawad, Mississippi State University, Starkville, MS 39759 USA (e-mail:
 
 (https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Robotics/Participants)
 
-{{tl|User WikiProject Robotics}}
-
-{{User WikiProject Robotics|nocat=1}}
+{{tl|User WikiProject Robotics}}{{User WikiProject Robotics|nocat=1}}
