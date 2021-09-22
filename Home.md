@@ -8,14 +8,14 @@ Fall 2021
 
 Reduced and Improved Visibility Graph for Robot Path Planning
 Note: this project is in the process and have not been completed yet.
-((*Objectives*))
+# Objectives
 The objective of the project is to
 * use Visibility Graph (VG) technique-based robot global path planning.
 * apply the Visibility Graph technique of robot global path planning  in workspace with a variety of obstacles.
 * improve this Visibility Graph technique of robot path planning and attempt creation of
 Reduced Visibility Graph (RVG) algorithm.
 
-** Project Requirements **
+# Project Requirements
 In the project, students are required to understand the Visibility Graph (VG) technique-based robot
 global path planning for robot path planning and attempt to improve it.
 
@@ -34,3 +34,6 @@ This is a demo of finding shortest paths using a visibility graph. Clicking on a
 
 # Euclidean Shortest Paths
 [Euclidean Shortest Paths](https://fribbels.github.io/shortestpath/writeup.html)
+
+# Notice
+This project has not completed yet ....
